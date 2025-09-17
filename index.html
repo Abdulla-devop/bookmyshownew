@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login_container">
+        <div class="login">
+            <form>
+              <label style="margin-bottom: 5px;"> Username </label>
+              <input type="text" placeholder="Enter your name" id="username" name="username" style="margin-bottom: 20px; height: 30px; border-radius: 5px;" required>
+                <label style="margin-bottom: 5px; font-weight:bolder;">Password</label>
+              <input type="password" placeholder="Enter your password" id="password" name="username" style="margin-bottom: 20px; height: 30px; border-radius: 5px;"  required>    
+                       <!-- <h2 class="title_log"> -->
+                        <a class="anc_tag" href="dashboard.html" onclick="loginfunc()"><button class="title_log">Login</button></a>     
+                       <h2 class="title_reg">
+                        <a class="anc_tag" href="register.html">Register</a>
+                       </h2> 
+            </form>
+        </div>
+    </div>
+    <!-- <form>
+
+    </form> -->
+
+    <script>
+              function loginfunc(){
+                const user = document.getElementById('username').value;
+                const psw = document.getElementById('password').value;
+                if(user === "Abdulla" && psw === "Pass@1234"){
+                    alert("Login successful");
+                }else{
+                    alert("Invalid credentials, Please try again")
+                }
+
+              }
+    </script>
+</body>
+</html>

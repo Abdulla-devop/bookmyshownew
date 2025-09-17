@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"/>
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> -->
+</head>
+<body>
+
+       <div class="navbar">
+    
+        <ul class="navbar_content">
+            <li>Movies </li>
+            <li>Stream </li>
+            <li>Events </li>
+            <li>Plays </li>
+            <li>Sports </li>
+            <li>Activities </li>
+        </ul>
+         <ul class="navbar_content_one">
+            <li>ListYourShow </li>
+            <li>Corporates </li>
+            <li>Offers </li>
+            <li><a class="anc_tag" href="aboutindex.html">About</a> </li>
+            <li><a class="anc_tag" href="login.html">Logout</a> </li>
+        </ul>
+    </div>
+
+    <div class="booknow-page">
+        <div class="book-box"> 
+            <div class="drp-box">
+        <select id="selectedseat" class="seat-select">
+  <option value="First class">First class - ₹480</option>
+  <option value="Second class">Second class - ₹320</option>
+  <option value="Normal">Normal- ₹250</option>
+</select>
+  <select id="selectedseat" class="seat-select">
+  <option value="First class">10:00 am</option>
+  <option value="Second class">1:00 pm</option>
+  <option value="Normal">4:00 pm</option>
+</select>
+<form>
+    <input  class="seat-select" id="total-seat" type="number" placeholder="How many seats">
+</form>
+
+ <a href="paymentpage.html" onclick="totalpayment()"><button class="book-now">Total</button></a>
+</div>   
+ </div>
+</div>
+    <script>
+         function totalpayment(){
+           const seatselected = document.getElementById('selectedseat').value;
+           const totalselected = document.getElementById('total-seat').value;
+           if(seatselected === "First class"){
+                let total = 480 * totalselected
+                 alert('Your total payment is'+ " " + total)
+           }   else if(seatselected === "Second class"){
+                         total = 320 * totalselected
+                 alert('Your total payment is'+ " " + total)
+                 }
+                  else if(seatselected === "Normal"){
+                        total = 250 * totalselected
+                 alert('Your total payment is'+ " " + total)
+                 }
+
+           else{
+            alert('Please select the seat type')
+           }
+         }
+    </script>
+    </body>
+</html>
